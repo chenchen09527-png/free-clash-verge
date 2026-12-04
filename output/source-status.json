@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:42:39.200906+00:00",
+  "generated_at": "2026-12-04T21:34:58.992057+00:00",
   "proxy_count": 500,
   "sources": [
     {
@@ -13,8 +13,8 @@
       "name": "Au1rxx/free-vpn-subscriptions",
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
       "ok": true,
-      "received": 1785,
-      "added": 401
+      "received": 1780,
+      "added": 403
     },
     {
       "name": "awesome-vpn/awesome-vpn",
@@ -35,7 +35,7 @@
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "ok": true,
       "received": 326,
-      "added": 273
+      "added": 272
     },
     {
       "name": "anaer/Sub",
