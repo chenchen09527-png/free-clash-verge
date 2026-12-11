@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:08:46.644203+00:00",
+  "generated_at": "2026-12-11T06:47:23.955847+00:00",
   "proxy_count": 500,
   "sources": [
     {
@@ -13,8 +13,8 @@
       "name": "Au1rxx/free-vpn-subscriptions",
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
       "ok": true,
-      "received": 1653,
-      "added": 485
+      "received": 1697,
+      "added": 455
     },
     {
       "name": "awesome-vpn/awesome-vpn",
@@ -42,14 +42,14 @@
       "url": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
       "ok": true,
       "received": 2373,
-      "added": 2249
+      "added": 2247
     },
     {
       "name": "ermaozi01/free_clash_vpn",
       "url": "https://raw.githubusercontent.com/ermaozi01/free_clash_vpn/main/subscribe/clash.yml",
       "ok": true,
       "received": 30,
-      "added": 10
+      "added": 9
     },
     {
       "name": "peasoft/NoMoreWalls",
